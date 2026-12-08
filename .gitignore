@@ -1,0 +1,8 @@
+# Audio and video media
+*.mp4
+*.wav
+
+# Participant-level analysis outputs and run provenance
+results/baseline_gapdetection/
+results/afc/
+results/group_comparison/
